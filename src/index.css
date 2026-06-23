@@ -1,0 +1,74 @@
+@import url('https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --bg-primary: #f8fafc;
+    --bg-secondary: #f1f5f9;
+    --text-primary: #0f172a;
+    --text-secondary: #475569;
+    --border-color: #e2e8f0;
+  }
+  .dark {
+    --bg-primary: #0a0f1e;
+    --bg-secondary: #111827;
+    --text-primary: #f1f5f9;
+    --text-secondary: #94a3b8;
+    --border-color: #1e293b;
+  }
+  body {
+    @apply bg-slate-50 dark:bg-[#0a0f1e] text-slate-900 dark:text-slate-100 transition-colors duration-300;
+    font-family: 'Inter', system-ui, sans-serif;
+  }
+  * { @apply scroll-smooth; }
+  input[type=number]::-webkit-inner-spin-button,
+  input[type=number]::-webkit-outer-spin-button { -webkit-appearance: none; margin: 0; }
+}
+
+@layer components {
+  .card {
+    @apply bg-white dark:bg-slate-800/80 rounded-2xl border border-slate-200 dark:border-slate-700/50 shadow-sm backdrop-blur-sm;
+  }
+  .input-field {
+    @apply w-full px-4 py-3 rounded-xl border border-slate-200 dark:border-slate-600 bg-slate-50 dark:bg-slate-700/50 text-slate-900 dark:text-slate-100 focus:outline-none focus:ring-2 focus:ring-brand-500 focus:border-transparent transition-all placeholder-slate-400 dark:placeholder-slate-500;
+  }
+  .btn-primary {
+    @apply bg-brand-600 hover:bg-brand-700 text-white font-semibold px-6 py-3 rounded-xl transition-all duration-200 shadow-sm hover:shadow-brand-500/25 hover:shadow-md active:scale-[0.98];
+  }
+  .btn-secondary {
+    @apply bg-slate-100 dark:bg-slate-700 hover:bg-slate-200 dark:hover:bg-slate-600 text-slate-700 dark:text-slate-200 font-medium px-4 py-2 rounded-xl transition-all duration-200;
+  }
+  .result-card {
+    @apply card p-5 flex flex-col gap-1;
+  }
+  .label-text {
+    @apply text-xs font-semibold uppercase tracking-widest text-slate-400 dark:text-slate-500;
+  }
+  .result-value {
+    @apply text-2xl font-bold font-display text-slate-900 dark:text-white;
+  }
+  .highlight-value {
+    @apply text-3xl font-bold font-display text-brand-600 dark:text-brand-400;
+  }
+  .page-container {
+    @apply max-w-5xl mx-auto px-4 py-8;
+  }
+  .page-title {
+    @apply text-3xl font-bold font-display text-slate-900 dark:text-white;
+  }
+  .page-subtitle {
+    @apply text-slate-500 dark:text-slate-400 mt-1;
+  }
+  .section-grid {
+    @apply grid grid-cols-1 md:grid-cols-2 gap-6 mt-8;
+  }
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { @apply bg-transparent; }
+::-webkit-scrollbar-thumb { @apply bg-slate-300 dark:bg-slate-600 rounded-full; }
+::-webkit-scrollbar-thumb:hover { @apply bg-brand-400; }
