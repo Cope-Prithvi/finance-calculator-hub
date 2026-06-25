@@ -1,3 +1,4 @@
+import AdSlot from '../components/AdSlot';
 import { useState, useCallback } from 'react';
 import { LineChart, Line, XAxis, YAxis, CartesianGrid, Tooltip, ResponsiveContainer, Legend } from 'recharts';
 import { calcCI, formatCurrency } from '../utils/financeFormulas';
@@ -34,6 +35,7 @@ export default function CompoundInterestCalculator() {
 
   return (
     <div className="page-container animate-fade-in">
+      <AdSlot type="banner" className="mb-6" />
       <div className="mb-6">
         <h1 className="page-title">Compound Interest Calculator</h1>
         <p className="page-subtitle">See the power of compounding over time</p>

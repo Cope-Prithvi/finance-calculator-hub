@@ -3,6 +3,7 @@ import { Routes, Route } from 'react-router-dom';
 import { ThemeProvider } from './context/ThemeContext';
 import Navbar from './components/Navbar';
 import Footer from './components/Footer';
+import AdSlot from './components/AdSlot';
 
 const Home = lazy(() => import('./pages/Home'));
 const CurrencyConverter = lazy(() => import('./pages/CurrencyConverter'));
@@ -16,6 +17,7 @@ const IncomeTaxCalculator = lazy(() => import('./pages/IncomeTaxCalculator'));
 const CompoundInterestCalculator = lazy(() => import('./pages/CompoundInterestCalculator'));
 const CAGRCalculator = lazy(() => import('./pages/CAGRCalculator'));
 const MarginCalculator = lazy(() => import('./pages/MarginCalculator'));
+const UnitConverter = lazy(() => import('./pages/UnitConverter'));
 const AboutLazy = lazy(() => import('./pages/StaticPages').then(m => ({ default: m.AboutPage })));
 const ContactLazy = lazy(() => import('./pages/StaticPages').then(m => ({ default: m.ContactPage })));
 const PrivacyLazy = lazy(() => import('./pages/StaticPages').then(m => ({ default: m.PrivacyPage })));
@@ -62,6 +64,7 @@ export default function App() {
               <Route path="/compound-interest" element={<CompoundInterestCalculator />} />
               <Route path="/cagr" element={<CAGRCalculator />} />
               <Route path="/margin" element={<MarginCalculator />} />
+              <Route path="/unit-converter" element={<UnitConverter />} />
               <Route path="/about" element={<AboutLazy />} />
               <Route path="/contact" element={<ContactLazy />} />
               <Route path="/privacy" element={<PrivacyLazy />} />
@@ -69,6 +72,7 @@ export default function App() {
             </Routes>
           </Suspense>
         </main>
+        <AdSlot type="sticky" className="fixed bottom-0 left-0 right-0 z-40 md:hidden" />
         <Footer />
       </div>
     </ThemeProvider>

@@ -15,6 +15,7 @@ const CALCULATORS = [
   { name: 'Compound Interest', path: '/compound-interest', emoji: '📊' },
   { name: 'CAGR Calculator', path: '/cagr', emoji: '🚀' },
   { name: 'Margin Calculator', path: '/margin', emoji: '💹' },
+  { name: 'Unit Converter', path: '/unit-converter', emoji: '🔄' },
 ];
 
 const NAV_LINKS = [

@@ -1,3 +1,5 @@
+import AdSlot from '../components/AdSlot';
+import { numberToWords } from '../utils/numberUtils';
 import { useState, useCallback } from 'react';
 import { BarChart, Bar, XAxis, YAxis, CartesianGrid, Tooltip, ResponsiveContainer } from 'recharts';
 import { calcFD, formatCurrency } from '../utils/financeFormulas';
@@ -22,6 +24,7 @@ export default function FDCalculator() {
 
   return (
     <div className="page-container animate-fade-in">
+      <AdSlot type="banner" className="mb-6" />
       <div className="mb-6">
         <h1 className="page-title">FD Calculator</h1>
         <p className="page-subtitle">Calculate Fixed Deposit maturity amount and interest earned</p>
@@ -70,6 +73,7 @@ export default function FDCalculator() {
           <div className="card p-6">
             <p className="label-text mb-1">Maturity Amount</p>
             <p className="highlight-value">{formatCurrency(result.maturity)}</p>
+            <p className="text-xs text-slate-400 mt-1">{numberToWords(Math.round(result.maturity))}</p>
             <div className="grid grid-cols-2 gap-3 mt-4">
               <div className="result-card">
                 <span className="label-text">Principal</span>

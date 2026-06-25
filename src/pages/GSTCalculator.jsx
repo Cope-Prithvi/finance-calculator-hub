@@ -1,3 +1,4 @@
+import AdSlot from '../components/AdSlot';
 import { useState, useCallback } from 'react';
 import { calcGST, formatCurrency, formatNumber } from '../utils/financeFormulas';
 import ResultActions from '../components/ResultActions';
@@ -19,6 +20,7 @@ export default function GSTCalculator() {
 
   return (
     <div className="page-container animate-fade-in">
+      <AdSlot type="banner" className="mb-6" />
       <div className="mb-6">
         <h1 className="page-title">GST Calculator</h1>
         <p className="page-subtitle">Calculate GST amount, CGST, SGST and total value</p>

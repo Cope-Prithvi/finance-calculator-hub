@@ -7,7 +7,7 @@ const CALC_LINKS = [
   ['RD Calculator', '/rd'], ['Loan Calculator', '/loan'],
   ['GST Calculator', '/gst'], ['Income Tax', '/income-tax'],
   ['Compound Interest', '/compound-interest'], ['CAGR Calculator', '/cagr'],
-  ['Margin Calculator', '/margin'],
+  ['Margin Calculator', '/margin'], ['Unit Converter', '/unit-converter'],
 ];
 
 export default function Footer() {
@@ -91,3 +91,5 @@ export default function Footer() {
     </footer>
   );
 }
+
+// Mobile sticky ad — imported separately where needed

@@ -1,3 +1,5 @@
+import AdSlot from '../components/AdSlot';
+import { numberToWords } from '../utils/numberUtils';
 import { useCallback } from 'react';
 import { useState } from 'react';
 import { AreaChart, Area, XAxis, YAxis, CartesianGrid, Tooltip, ResponsiveContainer, Legend } from 'recharts';
@@ -18,6 +20,7 @@ export default function SipCalculator() {
 
   return (
     <div className="page-container animate-fade-in">
+      <AdSlot type="banner" className="mb-6" />
       <div className="mb-6">
         <h1 className="page-title">SIP Calculator</h1>
         <p className="page-subtitle">Plan your systematic investment and see how wealth grows</p>
@@ -70,6 +73,7 @@ export default function SipCalculator() {
           <div className="card p-6">
             <p className="label-text mb-1">Total Corpus Value</p>
             <p className="highlight-value">{formatCurrency(result.total)}</p>
+            <p className="text-xs text-slate-400 mt-1">{numberToWords(Math.round(result.total))}</p>
             <div className="grid grid-cols-2 gap-3 mt-4">
               <div className="result-card">
                 <span className="label-text">Invested</span>

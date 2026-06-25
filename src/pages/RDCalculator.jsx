@@ -1,3 +1,5 @@
+import AdSlot from '../components/AdSlot';
+import { numberToWords } from '../utils/numberUtils';
 import { useState, useCallback } from 'react';
 import { AreaChart, Area, XAxis, YAxis, CartesianGrid, Tooltip, ResponsiveContainer } from 'recharts';
 import { calcRD, formatCurrency } from '../utils/financeFormulas';
@@ -20,6 +22,7 @@ export default function RDCalculator() {
 
   return (
     <div className="page-container animate-fade-in">
+      <AdSlot type="banner" className="mb-6" />
       <div className="mb-6">
         <h1 className="page-title">RD Calculator</h1>
         <p className="page-subtitle">Calculate Recurring Deposit maturity value and interest</p>
@@ -61,6 +64,7 @@ export default function RDCalculator() {
           <div className="card p-6">
             <p className="label-text mb-1">Maturity Value</p>
             <p className="highlight-value">{formatCurrency(result.maturity)}</p>
+          <p className="text-xs text-slate-400 mt-1">{numberToWords(Math.round(result.maturity))}</p>
             <div className="grid grid-cols-2 gap-3 mt-4">
               <div className="result-card">
                 <span className="label-text">Total Deposits</span>

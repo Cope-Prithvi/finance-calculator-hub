@@ -1,3 +1,4 @@
+import AdSlot from '../components/AdSlot';
 import { useState, useCallback } from 'react';
 import { BarChart, Bar, XAxis, YAxis, CartesianGrid, Tooltip, ResponsiveContainer, Cell } from 'recharts';
 import { calcIncomeTax, formatCurrency, formatNumber } from '../utils/financeFormulas';
@@ -20,6 +21,7 @@ export default function IncomeTaxCalculator() {
 
   return (
     <div className="page-container animate-fade-in">
+      <AdSlot type="banner" className="mb-6" />
       <div className="mb-6">
         <h1 className="page-title">Income Tax Calculator</h1>
         <p className="page-subtitle">Estimate your income tax as per India's FY 2024-25 tax slabs</p>
