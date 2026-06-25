@@ -1,4 +1,4 @@
-import { Mail, GitBranch, ExternalLink, TrendingUp, Target, Shield, Zap } from 'lucide-react';
+import { Mail, ExternalLink, TrendingUp, Target, Shield, Zap } from 'lucide-react';
 
 export function AboutPage() {
   return (
@@ -65,8 +65,7 @@ export function ContactPage() {
         <h2 className="font-semibold text-slate-900 dark:text-white mb-4">Get in Touch</h2>
         <div className="space-y-3">
           {[
-            { icon: <Mail size={18} />, label: 'Email', value: 'hello@fincalchub.com', href: 'mailto:hello@fincalchub.com' },
-            { icon: <GitBranch size={18} />, label: 'GitHub', value: 'github.com/fincalchub', href: '#' },
+            { icon: <Mail size={18} />, label: 'Email', value: 'lohokare.prithvi7@gmail.com.com', href: 'mailto:hello@fincalchub.com' },
             { icon: <ExternalLink size={18} />, label: 'LinkedIn', value: 'linkedin.com/company/fincalchub', href: '#' },
           ].map(c => (
             <a key={c.label} href={c.href}
